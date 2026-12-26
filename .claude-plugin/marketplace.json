@@ -65,6 +65,16 @@
       },
       "source": "./skills/high-value-tests",
       "category": "development"
+    },
+    {
+      "name": "elon-method",
+      "description": "Distill a messy problem with Elon Musk's five-step algorithm: question requirements, delete, simplify, accelerate, then automate.",
+      "version": "1.0.0",
+      "author": {
+        "name": "linuxlewis"
+      },
+      "source": "./skills/elon-method",
+      "category": "productivity"
     }
   ]
 }
