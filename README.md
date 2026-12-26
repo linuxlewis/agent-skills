@@ -22,6 +22,7 @@ npx skills add linuxlewis/agent-skills --skill ralph-runner
 npx skills add linuxlewis/agent-skills --skill openclaw-notify
 npx skills add linuxlewis/agent-skills --skill linuxlewis-code-review
 npx skills add linuxlewis/agent-skills --skill high-value-tests
+npx skills add linuxlewis/agent-skills --skill elon-method
 
 # Install all skills from this repo
 npx skills add linuxlewis/agent-skills --skill '*'
@@ -63,6 +64,7 @@ claude plugin install ralph-runner@linuxlewis-agent-skills
 claude plugin install openclaw-notify@linuxlewis-agent-skills
 claude plugin install linuxlewis-code-review@linuxlewis-agent-skills
 claude plugin install high-value-tests@linuxlewis-agent-skills
+claude plugin install elon-method@linuxlewis-agent-skills
 ```
 
 ### Manual
@@ -142,6 +144,18 @@ change.
 - Remove duplicate coverage and low-value permutations
 - Keep required security, data-integrity, and regression coverage
 
+### elon-method
+
+Distill a messy problem with Elon Musk's five-step engineering algorithm.
+
+- Restate the problem in plain language and separate the real goal from assumed
+  requirements
+- Question every requirement and name who imposed it
+- Delete parts and processes before simplifying, accelerating, or automating
+- End with a one-sentence distilled problem and a concrete next action
+
+Works on any problem, not only code.
+
 ## Structure
 
 ```
@@ -163,7 +177,9 @@ agent-skills/
 │   ├── linuxlewis-code-review/
 │   │   ├── SKILL.md
 │   │   └── references/
-│   └── high-value-tests/
+│   ├── high-value-tests/
+│   │   └── SKILL.md
+│   └── elon-method/
 │       └── SKILL.md
 ├── plugins/                     # Claude Code specific (commands)
 │   ├── pr-responder/
